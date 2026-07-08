@@ -1,0 +1,55 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+!frontend/lib/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env
+frontend/build/
+frontend/coverage/
+
+# Logs
+*.log
+
+# Face cache (synced from Supabase)
+faces/
+*.pkl

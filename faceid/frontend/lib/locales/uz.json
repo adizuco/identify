@@ -1,0 +1,693 @@
+{
+  "sidebar": {
+    "dashboard": "Boshqaruv paneli",
+    "users": "Xodimlar",
+    "admins": "Adminlar",
+    "attendance": "Davomat",
+    "companies": "Kompaniyalar",
+    "offices": "Ofislar",
+    "branches": "Ofislar",
+    "departments": "Bo'limlar",
+    "positions": "Lavozimlar",
+    "schedules": "Jadvallar",
+    "fines": "Jarimalar",
+    "payments": "Ish haqi to'lovlari",
+    "activity": "Xodimlarni kuzatish",
+    "settings": "Sozlamalar",
+    "profile": "Profil",
+    "logout": "Chiqish",
+    "faceid_admin": "HRD",
+    "faceid": "HRD",
+    "reports": "Hisobotlar",
+    "holidays": "Dam olish kunlari",
+    "group_hr": "HR",
+    "group_payroll": "Ish haqi",
+    "group_operations": "Boshqaruv",
+    "my_salary": "Maoshim",
+    "my_fines": "Jarimalarim",
+    "my_requests": "Arizalarim",
+    "check_in": "Belgilash",
+    "live_map": "Jonli xarita",
+    "support": "Yordam",
+    "management_system": "Boshqaruv tizimi",
+    "diagnostics": "Diagnostika"
+  },
+  "stats": {
+    "total_users": "Jami Xodimlar",
+    "total_companies": "Jami Kompaniyalar",
+    "today_entries": "Bugungi Kirishlar",
+    "weekly_attendance": "Haftalik Davomat Statistikasi",
+    "late_percentage": "Kechikish Foizi",
+    "on_time": "O'z vaqtida",
+    "late": "Kechikdi",
+    "daily_in_out": "Kunlik Kirish/Chiqish",
+    "in_count": "Kirish",
+    "out_count": "Chiqish"
+  },
+  "users": {
+    "title_employees": "Xodimlar Ro'yxati",
+    "title_admins": "Adminlar Ro'yxati",
+    "add_employee": "Xodim Qo'shish",
+    "add_admin": "Admin Qo'shish",
+    "import_csv": "CSV Import",
+    "table": {
+      "id": "ID",
+      "photo": "Rasm",
+      "name": "Ism Familiya",
+      "phone": "Telefon",
+      "role": "Rol",
+      "actions": "Amallar"
+    },
+    "roles": {
+      "super_admin": "Super Admin",
+      "company_admin": "Admin",
+      "worker": "Xodim"
+    },
+    "modal": {
+      "add_title": "Yangi Xodim Qo'shish",
+      "edit_title": "Xodimni Tahrirlash",
+      "name": "Ism Familiya",
+      "phone": "Telefon",
+      "company": "Kompaniya",
+      "photo": "Rasm",
+      "password": "Parol",
+      "role": "Rol",
+      "new_photo": "Yangi Rasm (ixtiyoriy)",
+      "cancel": "Bekor qilish",
+      "add": "Qo'shish",
+      "save": "Saqlash"
+    },
+    "active": "Faol",
+    "all_employees": "Barcha xodimlar",
+    "hire_new": "Yangi xodim yollash",
+    "offline": "Oflayn"
+  },
+  "companies": {
+    "title": "Kompaniyalar",
+    "no_admin": "Admin tayinlanmagan",
+    "add_button": "Kompaniya Qo'shish",
+    "table": {
+      "id": "ID",
+      "name": "Nomi",
+      "admin": "Admin",
+      "location": "Lokatsiya",
+      "actions": "Amallar"
+    },
+    "map": {
+      "total_objects": "Jami Obyektlar"
+    },
+    "modal": {
+      "add_title": "Yangi Kompaniya",
+      "edit_title": "Kompaniyani Tahrirlash",
+      "name": "Nomi",
+      "location": "Lokatsiya (Lat, Lon)",
+      "admin_section": "Admin Ma'lumotlari",
+      "admin_name": "Ism",
+      "admin_phone": "Telefon",
+      "cancel": "Bekor qilish",
+      "create": "Yaratish",
+      "update": "Yangilash"
+    }
+  },
+  "offices": {
+    "title": "Ofislar",
+    "add_button": "Ofis Qo'shish",
+    "table": {
+      "id": "ID",
+      "name": "Nomi",
+      "location": "Lokatsiya",
+      "actions": "Amallar",
+      "empty": "Ofislar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi Ofis",
+      "edit_title": "Ofisni Tahrirlash",
+      "name": "Nomi",
+      "location": "Joylashuv",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash",
+      "update": "Yangilash",
+      "location_required": "Iltimos, ofis joyini xaritada tanlang"
+    }
+  },
+  "schedule": {
+    "title": "Ish Jadvali",
+    "add_button": "Jadval Qo'shish",
+    "not_set": "Belgilanmagan",
+    "no_workers": "Xodimlar mavjud emas",
+    "error": "Xatolik",
+    "time_error": "Tugash vaqti boshlanish vaqtidan keyin bo'lishi kerak!",
+    "table": {
+      "id": "ID",
+      "employee": "Xodim",
+      "phone": "Telefon",
+      "start": "Boshlanish",
+      "end": "Tugash",
+      "actions": "Amallar"
+    },
+    "modal": {
+      "add_title": "Ish Vaqtini Belgilash",
+      "edit_title": "Ish Vaqtini Tahrirlash",
+      "employee": "Xodim",
+      "select": "Tanlang...",
+      "start": "Boshlanish vaqti",
+      "end": "Tugash vaqti",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    }
+  },
+  "attendance": {
+    "title": "Davomat Tarixi",
+    "export_csv": "CSV Yuklab olish",
+    "late": "Kechikdi",
+    "on_time": "O'z vaqtida",
+    "table": {
+      "time": "Vaqt",
+      "employee": "Xodim",
+      "status": "Holat",
+      "in": "Keldi",
+      "out": "Ketdi"
+    }
+  },
+  "settings": {
+    "title": "Kompaniya Sozlamalari",
+    "name": "Kompaniya Nomi",
+    "location": "Asosiy Lokatsiya (Lat, Lon)",
+    "location_hint": "* Botda masofani o'lchash uchun asosiy nuqta.",
+    "save": "O'zgarishlarni Saqlash",
+    "password_section": "Parolni O'zgartirish",
+    "current_password": "Joriy Parol",
+    "new_password": "Yangi Parol",
+    "confirm_password": "Parolni Tasdiqlang",
+    "change_password": "O'zgartirish",
+    "radius": "Geofencing Radiusi (metr)",
+    "radius_hint": "* Xodimlar shu radius ichida check-in qila oladi",
+    "account_settings": "Akkaunt sozlamalari",
+    "department": "Bo'lim",
+    "download_certificate": "Sertifikatni yuklab olish",
+    "enroll_new": "Yangi xodimni ro'yxatdan o'tkazish",
+    "face_admin": "Face ID boshqaruvi",
+    "locations": "Manzillar",
+    "manage_role": "Rolni boshqarish",
+    "org_details": "Tashkilot ma'lumotlari",
+    "revoke_access": "Kirishni bekor qilish",
+    "role_short": "Rol",
+    "save_changes": "O'zgarishlarni saqlash"
+  },
+  "profile": {
+    "title": "Mening Profilim",
+    "info": "Shaxsiy Ma'lumotlar",
+    "name": "Ism Familiya",
+    "phone": "Telefon",
+    "role": "Lavozim",
+    "company": "Kompaniya",
+    "schedule": "Ish Jadvali",
+    "start_time": "Boshlanish",
+    "end_time": "Tugash",
+    "no_schedule": "Jadval belgilanmagan",
+    "my_attendance": "Mening Davomatim"
+  },
+  "common": {
+    "error": "Xatolik",
+    "unknown": "Noma'lum",
+    "search": "Qidirish...",
+    "select": "Tanlang...",
+    "clear": "Tozalash",
+    "no_data": "Ma'lumot topilmadi",
+    "showing": "Ko'rsatilmoqda",
+    "confirm_delete": "O'chirishni tasdiqlang",
+    "delete": "O'chirish",
+    "search_address": "Manzilni kiriting...",
+    "optional": "ixtiyoriy",
+    "export": "PDF eksport",
+    "filters": "Filtrlar",
+    "search_branches": "Ofislarni qidirish...",
+    "search_employees": "Ism, lavozim yoki bo'lim bo'yicha qidirish...",
+    "view_all": "Barcha yozuvlar",
+    "view_all_terminals": "Barcha terminallar",
+    "loading": "Yuklanmoqda...",
+    "map_loading": "Xarita yuklanmoqda...",
+    "edit": "Tahrirlash",
+    "email": "Email",
+    "showing_results": "{{total}} tadan {{shown}} tasi ko'rsatilmoqda"
+  },
+  "messages": {
+    "company_and_admin_created": "Kompaniya va Admin muvaffaqiyatli yaratildi!",
+    "company_created": "Kompaniya qo'shildi!",
+    "company_created_admin_error": "Kompaniya ochildi, lekin admin yaratishda xatolik",
+    "company_updated": "Kompaniya ma'lumotlari yangilandi!",
+    "user_created": "Xodim qo'shildi!",
+    "user_created_photo_error": "Xodim qo'shildi, lekin rasm yuklashda xatolik yuz berdi",
+    "user_deleted": "Xodim o'chirildi!",
+    "delete_user_confirm": "{{name}} ni o'chirishni xohlaysizmi? Bu amalni qaytarib bo'lmaydi.",
+    "office_created": "Yangi ofis qo'shildi!",
+    "office_updated": "Ofis ma'lumotlari yangilandi!",
+    "office_deleted": "Ofis o'chirildi!",
+    "delete_office_confirm": "{{name}} ofisini o'chirishni xohlaysizmi?",
+    "updated": "Ma'lumotlar yangilandi!",
+    "updated_photo_error": "Ma'lumotlar yangilandi, lekin rasm yuklashda xatolik yuz berdi",
+    "select_company": "Iltimos, kompaniyani tanlang!",
+    "password_changed": "Parol muvaffaqiyatli o'zgartirildi!",
+    "password_mismatch": "Yangi parollar mos kelmaydi!",
+    "wrong_password": "Joriy parol noto'g'ri!",
+    "holiday_created": "Dam olish kuni qo'shildi!",
+    "holiday_deleted": "Dam olish kuni o'chirildi!",
+    "delete_holiday_confirm": "{{name}} ni o'chirishni xohlaysizmi?",
+    "import_success": "{{count}} ta xodim muvaffaqiyatli yuklandi!",
+    "import_error": "Import qilishda xatolik",
+    "delete_generic": "{{name}} ni o'chirishni xohlaysizmi?"
+  },
+  "login": {
+    "title": "Identify Tizimi",
+    "subtitle": "Tizimga kirish uchun ma'lumotlaringizni kiriting",
+    "phone": "Telefon raqam",
+    "password": "Parol",
+    "button": "Kirish",
+    "checking": "Tekshirilmoqda...",
+    "error_creds": "Telefon raqam yoki parol xato!",
+    "footer": "Identify System. Barcha huquqlar himoyalangan."
+  },
+  "reports": {
+    "title": "Oylik Hisobot",
+    "month": "Oy",
+    "table": {
+      "name": "Xodim",
+      "days_present": "Ish kunlari",
+      "late_count": "Kechikishlar",
+      "on_time_rate": "O'z vaqtida %"
+    }
+  },
+  "holidays": {
+    "title": "Dam Olish Kunlari",
+    "add_button": "Qo'shish",
+    "table": {
+      "date": "Sana",
+      "name": "Nomi",
+      "actions": "Amallar",
+      "empty": "Dam olish kunlari yo'q"
+    },
+    "modal": {
+      "add_title": "Dam olish kuni qo'shish",
+      "name": "Nomi",
+      "date": "Sana",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    }
+  },
+  "landing": {
+    "nav": {
+      "features": "Imkoniyatlar",
+      "how_it_works": "Qanday ishlaydi",
+      "stats": "Raqamlar",
+      "login": "Kirish"
+    },
+    "hero": {
+      "badge": "Zamonaviy davomat tizimi",
+      "title_highlight": "Yuzni tanish orqali",
+      "title_rest": "davomat tizimi",
+      "description": "Xodimlarning davomatini yuz tanish texnologiyasi orqali avtomatik nazorat qiling. Geolokatsiya, Telegram bot va real-time hisobotlar bilan.",
+      "cta": "Boshlash",
+      "learn_more": "Batafsil"
+    },
+    "features": {
+      "title": "Barcha imkoniyatlar bir joyda",
+      "subtitle": "Identify tizimi sizning kompaniyangiz uchun kerakli barcha vositalarni taqdim etadi",
+      "face_id": {
+        "title": "Yuz tanish (FaceID)",
+        "description": "Sun'iy intellekt yordamida xodimlarni yuzidan tanib, davomatni avtomatik qayd etadi"
+      },
+      "geolocation": {
+        "title": "Geolokatsiya tekshiruvi",
+        "description": "Xodimlar faqat belgilangan hududda check-in qila oladi. GPS asosida masofani nazorat qiladi"
+      },
+      "dashboard": {
+        "title": "Real-time dashboard",
+        "description": "Barcha ma'lumotlarni jonli kuzating. Kirish/chiqish, kechikishlar va statistika bir joyda"
+      },
+      "telegram": {
+        "title": "Telegram bot",
+        "description": "Xodimlar Telegram orqali davomat belgilaydi. Admin bildirishnomalar oladi"
+      },
+      "multi_tenant": {
+        "title": "Ko'p kompaniya",
+        "description": "Bir tizimda bir nechta kompaniya va ofislarni boshqaring. Har biriga alohida admin"
+      },
+      "reports": {
+        "title": "Hisobotlar va statistika",
+        "description": "Oylik hisobotlar, kechikish foizi, ish kunlari va boshqa ko'rsatkichlarni kuzating"
+      }
+    },
+    "how_it_works": {
+      "title": "3 oddiy qadamda boshlang",
+      "subtitle": "Tizimni sozlash juda oson — bir necha daqiqada tayyor",
+      "step1": {
+        "title": "Ro'yxatdan o'ting",
+        "description": "Kompaniya yarating va admin sifatida tizimga kiring"
+      },
+      "step2": {
+        "title": "Xodimlarni qo'shing",
+        "description": "Xodimlarning ismini, telefon raqamini va rasmini yuklang"
+      },
+      "step3": {
+        "title": "Davomat boshlansin",
+        "description": "Xodimlar Telegram bot orqali yuzini skanerlash bilan davomatni belgilaydi"
+      }
+    },
+    "stats": {
+      "title": "Ishonchli raqamlar",
+      "subtitle": "Tizimimiz tezkor, aniq va uzluksiz ishlaydi",
+      "accuracy": "Yuzni tanish aniqligi",
+      "speed": "Tanish tezligi",
+      "uptime": "Uzluksiz ishlash"
+    },
+    "cta": {
+      "title": "Hoziroq boshlang",
+      "description": "Kompaniyangiz davomatini zamonaviy texnologiya bilan nazorat qiling. Bepul sinab ko'ring!",
+      "button": "Bepul boshlash"
+    },
+    "footer": {
+      "rights": "Barcha huquqlar himoyalangan."
+    }
+  },
+  "departments": {
+    "title": "Bo'limlar",
+    "add_button": "Bo'lim qo'shish",
+    "table": {
+      "id": "ID",
+      "name": "Nomi",
+      "employee_count": "Xodimlar",
+      "actions": "Amallar",
+      "empty": "Bo'limlar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi bo'lim",
+      "edit_title": "Bo'limni tahrirlash",
+      "name": "Bo'lim nomi",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    }
+  },
+  "positions": {
+    "title": "Lavozimlar",
+    "add_button": "Lavozim qo'shish",
+    "table": {
+      "id": "ID",
+      "name": "Nomi",
+      "employee_count": "Xodimlar",
+      "actions": "Amallar",
+      "empty": "Lavozimlar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi lavozim",
+      "edit_title": "Lavozimni tahrirlash",
+      "name": "Lavozim nomi",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    }
+  },
+  "fines": {
+    "title": "Jarimalar",
+    "add_button": "Jarima yaratish",
+    "assign_button": "Xodimga jarima tayinlash",
+    "assigned_button": "Tayinlangan jarimalarni ko'rish",
+    "status": {
+      "active": "Yoqilgan",
+      "inactive": "O'chirilgan"
+    },
+    "types": {
+      "late_arrival": "Kech kelish",
+      "no_show": "Chiqish yo'q",
+      "missing_day": "Kelmagan kun",
+      "early_leave": "Erta ketish"
+    },
+    "table": {
+      "name": "Jarima nomi",
+      "status": "Holat",
+      "company": "Kompaniya",
+      "types": "Jarima turlari",
+      "updated": "Yangilangan",
+      "actions": "Amallar",
+      "empty": "Jarimalar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi jarima",
+      "edit_title": "Jarimani tahrirlash",
+      "name": "Jarima nomi",
+      "amount": "Miqdor",
+      "active_types": "Faol jarima turlari",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    }
+  },
+  "payments": {
+    "title": "Ish haqi to'lovlari",
+    "history_title": "Ish haqi tarixi",
+    "add_button": "Ish haqi to'lovini qo'shish",
+    "view_history": "To'lovlar ro'yxati",
+    "calculate": "Ish haqini o'rnatish",
+    "add_bonus": "Bonus qo'shish",
+    "calculated_title": "Hisoblangan ish haqi",
+    "base_salary": "Asosiy ish haqi",
+    "bonuses": "Bonuslar",
+    "fines_total": "Jarimalar",
+    "paid": "To'langan",
+    "remaining": "Qolgan",
+    "total": "Jami",
+    "salary_type": "Ish haqi turi",
+    "amount": "Summa",
+    "start_date": "Boshlanish sanasi",
+    "monthly": "Oylik",
+    "table": {
+      "employee": "Xodim",
+      "amount": "Miqdor",
+      "month": "Oy",
+      "year": "Yil",
+      "actions": "Amallar",
+      "empty": "To'lovlar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi to'lov",
+      "edit_title": "To'lovni tahrirlash",
+      "employee": "Xodim",
+      "amount": "Miqdor",
+      "month": "Oy",
+      "year": "Yil",
+      "note": "Izoh",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash",
+      "month_placeholder": "Sentabr"
+    }
+  },
+  "activity": {
+    "title": "Xodimlarni kuzatish",
+    "table": {
+      "time": "Vaqt",
+      "employee": "Xodim",
+      "action": "Harakat",
+      "details": "Tafsilotlar",
+      "empty": "Harakatlar mavjud emas"
+    },
+    "view_calendar": "Kalendar",
+    "view_list": "Ro'yxat",
+    "present": "Kelganlar",
+    "late_today": "Kechikkanlar",
+    "all_offices": "Barcha ofislar",
+    "all_status": "Barcha holatlar",
+    "on_time": "O'z vaqtida",
+    "late": "Kechikish",
+    "unverified": "Tasdiqlanmagan",
+    "manual_entry": "Qo'lda kiritish",
+    "col_employee": "Xodim",
+    "col_office": "Ofis",
+    "col_time_in": "Kelgan vaqti",
+    "col_method": "Usul",
+    "col_status": "Holat",
+    "col_action": "Amal",
+    "insight_title": "Haftalik tahlil",
+    "insight_body": "Davomat o'tgan seshanbaga nisbatan 12% ga oshdi. Aksariyat xodimlar belgilanish uchun Face ID dan foydalanmoqda, bu qabulxonadagi o'rtacha navbat vaqtini 4 daqiqaga qisqartirdi.",
+    "view_usage": "Face ID foydalanishni ko'rish",
+    "reg_checkin": "Belgilanish vaqti",
+    "pending_verifications": "Tekshiruv kutilmoqda",
+    "manual_overrides": "Qo'lda o'zgartirishlar",
+    "identity_mismatches": "Shaxs nomuvofiqliklari",
+    "review_flags": "Belgilarni ko'rib chiqish"
+  },
+  "requests": {
+    "title": "Qo'shimcha ish arizalari",
+    "table": {
+      "employee": "Xodim",
+      "date": "Sana",
+      "description": "Tavsif",
+      "time": "Vaqt",
+      "status": "Holat"
+    },
+    "status": {
+      "pending": "Kutilmoqda",
+      "approved": "Qabul qilindi",
+      "rejected": "Rad etildi"
+    }
+  },
+  "branches": {
+    "title": "Ofislar",
+    "subtitle": "Ofislar ro'yxati",
+    "add_button": "Yangi ofis",
+    "table": {
+      "name": "Nomi",
+      "company": "Kompaniya",
+      "address": "Manzil",
+      "radius": "Radius (m)",
+      "actions": "Amallar",
+      "empty": "Ofislar mavjud emas"
+    },
+    "modal": {
+      "add_title": "Yangi ofis",
+      "edit_title": "Ofisni tahrirlash",
+      "name": "Nomi",
+      "location": "Manzil",
+      "radius": "Radius (metr)",
+      "cancel": "Bekor qilish",
+      "save": "Saqlash"
+    },
+    "add_new": "Yangi ofis qo'shish",
+    "regional_distribution": "Hududiy taqsimot",
+    "downtown": "Shahar markazi",
+    "industrial": "Sanoat hududi",
+    "quick_checkin": "Tezkor belgilash",
+    "configure_hint": "Avtomatik davomat uchun terminalni sozlang.",
+    "configure_terminal": "Terminalni sozlash",
+    "team_size": "Jamoa hajmi",
+    "status_active": "Faol",
+    "status_maintenance": "Texnik xizmat"
+  },
+  "dashboard_view": {
+    "title": "Xodimlar boshqaruv paneli",
+    "create_request": "Qo'lda davomat yaratish",
+    "stats": {
+      "all": "Barchasi",
+      "working": "Ishda",
+      "late": "Kech",
+      "absent": "Ishda emas"
+    },
+    "requests_title": "Qo'shimcha ish arizalari",
+    "table": {
+      "employee": "Xodim",
+      "date": "Sana",
+      "description": "Tavsif",
+      "time": "Vaqt",
+      "status": "Holat"
+    },
+    "absences": "Kelmaganlar",
+    "alert_dept": "Bo'lim boshliqlarini ogohlantirish",
+    "checkin_methods": "Belgilash usullari",
+    "on_leave": "Ta'tilda",
+    "peak_times": "Eng faol belgilanish vaqtlari",
+    "pending": "Kutilayotgan so'rovlar",
+    "quick_check_in": "Tezkor belgilash",
+    "recent_activity": "So'nggi faoliyat",
+    "unexcused": "Sababsiz",
+    "subtitle": "Bugungi davomat ko'rsatkichlari, {{date}}",
+    "last_12h": "So'nggi 12 soat",
+    "system_performance": "Qurilmalar bo'yicha tizim ko'rsatkichi",
+    "method_faceid": "Face ID terminallari",
+    "method_mobile": "Mobil ilova",
+    "method_manual": "Qo'lda kiritish"
+  },
+  "worker_requests": {
+    "create": "Ariza yuborish",
+    "desc_placeholder": "Bayram kuni qo'shimcha smena..."
+  },
+  "employee_modal": {
+    "first_name": "Ism",
+    "last_name": "Familiya",
+    "country_code": "Mamlakat kodi",
+    "phone": "Telefon",
+    "position": "Lavozim",
+    "department": "Bo'lim",
+    "branches": "Filiallar",
+    "schedule": "Jadval",
+    "schedule_search": "Jadvallarni qidirish",
+    "base_salary": "Asosiy ish haqi",
+    "photo": "Profil rasmi",
+    "photo_hint": "JPG / PNG. Katalog va Face ID uchun ishlatiladi."
+  },
+  "mini_app": {
+    "greeting": "Assalomu alaykum, {{name}}!",
+    "company": "{{company}} kompaniyasi",
+    "btn_check_in": "Keldi",
+    "btn_check_out": "Ketdi",
+    "type_check_in": "Keldi belgilash",
+    "type_check_out": "Ketdi belgilash",
+    "camera_title": "Selfie oling",
+    "camera_hint": "Yuzingizni doiraga joylashtiring",
+    "camera_hint_auto": "Yuzingizni doiraga joylashtiring",
+    "face_detected": "Yuz aniqlandi, qimirlamang...",
+    "auto_capture_hint": "Yuz aniqlanishi bilan avtomatik rasmga olinadi",
+    "model_loading": "Yuz aniqlash yuklanmoqda...",
+    "camera_capture": "Rasmga olish",
+    "verifying": "Tekshirilmoqda...",
+    "getting_location": "Joylashuv aniqlanmoqda...",
+    "submitting": "Yuborilmoqda...",
+    "success_title": "Muvaffaqiyatli!",
+    "success_time": "Vaqt: {{time}}",
+    "success_location": "Joy: {{location}}",
+    "success_distance": "Masofa: {{distance}}m",
+    "error_face": "Yuzingiz mos kelmadi. Qayta urinib ko'ring.",
+    "error_location": "Ofisdan uzoqdasiz! Masofa: {{distance}}m",
+    "error_camera_denied": "Kameraga ruxsat berilmadi. Iltimos, sozlamalardan ruxsat bering.",
+    "error_location_denied": "Joylashuvga ruxsat berilmadi. Iltimos, sozlamalardan ruxsat bering.",
+    "error_network": "Tarmoq xatosi. Qayta urinib ko'ring.",
+    "error_not_registered": "Siz tizimda ro'yxatdan o'tmagansiz. Adminga murojaat qiling.",
+    "error_not_worker": "Bu ilova faqat ishchilar uchun.",
+    "retry": "Qayta urinish",
+    "close": "Yopish",
+    "loading": "Yuklanmoqda..."
+  },
+  "calendar": {
+    "absent": "Kelmagan",
+    "high": "Yuqori",
+    "late": "Kechikkan",
+    "low": "Past",
+    "medium": "O'rta",
+    "present": "Kelgan",
+    "select_day": "Kunni tanlang",
+    "tap_hint": "Davomat tafsilotlarini ko'rish uchun kunni bosing.",
+    "today": "Bugun"
+  },
+  "live_map": {
+    "active_workers": "Faol xodimlar",
+    "empty": "Hozir ishda hech kim yo'q"
+  },
+  "location_picker": {
+    "hint": "Ofis joyini belgilash uchun xaritani bosing yoki belgini suring",
+    "use_my_location": "Mening joylashuvim",
+    "not_set": "Joylashuv hali tanlanmagan",
+    "radius": "Belgilash radiusi"
+  },
+  "diagnostics": {
+    "title": "Davomat diagnostikasi",
+    "subtitle": "Belgilashlar nega ko'rinmasligi — tayyorlik va xom ma'lumot",
+    "refresh": "Yangilash",
+    "blockers": "Ehtimoliy to'siqlar",
+    "blocker_no_office": "Hech bir ofisda to'g'ri joylashuv yo'q — geozona ishlamaydi.",
+    "blocker_no_face": "Hech bir xodimda Face ID rasmi yo'q — yuz tanish ishlamaydi.",
+    "workers": "Xodimlar",
+    "with_face": "Yuz biriktirilgan",
+    "with_office": "Ofis biriktirilgan",
+    "with_schedule": "Jadval biriktirilgan",
+    "today_entries": "Bugungi belgilashlar",
+    "offices": "Ofislar (geolokatsiya)",
+    "readiness": "Xodimlar tayyorligi",
+    "recent_raw": "So'nggi belgilashlar (xom)",
+    "valid": "Yaroqli",
+    "invalid": "Koordinatasiz",
+    "no_offices": "Ofislar yo'q",
+    "no_entries": "Hali belgilashlar yo'q",
+    "col_name": "Nomi",
+    "col_coords": "Koordinata",
+    "col_radius": "Radius",
+    "col_status": "Holat",
+    "col_worker": "Xodim",
+    "col_type": "Tur",
+    "col_method": "Usul"
+  }
+}

@@ -1,0 +1,11 @@
+opencv-python
+pandas
+deepface
+tf-keras
+supabase
+python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+PyJWT
+passlib[bcrypt]

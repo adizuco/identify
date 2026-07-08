@@ -1,0 +1,14 @@
+# Release signing — bu faylni `key.properties` deb nusxalang va to'ldiring.
+# `key.properties` git'ga KIRMAYDI (.gitignore'da). Keystore'ni xavfsiz saqlang!
+#
+# Keystore yaratish (bir marta):
+#   keytool -genkey -v -keystore ~/identify-upload-key.jks \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# So'ng quyidagilarni to'ldiring:
+
+storePassword=KEYSTORE_PAROLI
+keyPassword=KALIT_PAROLI
+keyAlias=upload
+# Keystore faylga absolyut yo'l (yoki android/ papkasiga nisbatan):
+storeFile=/Users/shahzod/identify-upload-key.jks

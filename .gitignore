@@ -1,0 +1,48 @@
+# Environment variables (SECRETLAR!)
+.env
+.env.local
+.env.production
+
+# Python
+venv/
+venv*/
+.venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+*.pkl
+*.pickle
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next.js
+.next/
+out/
+
+# Faces (local cache, Supabase dan yuklanadi)
+faces/
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+
+# IDE
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

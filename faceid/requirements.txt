@@ -1,0 +1,7 @@
+opencv-python
+pandas
+deepface
+tf-keras
+supabase
+python-telegram-bot
+python-dotenv

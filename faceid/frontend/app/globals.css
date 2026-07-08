@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(79, 70, 229, 0.18);
+}
+
+body {
+  background-color: #f0f2f5;
+}
+
+/* Landing-page font helpers (vars defined in layout.tsx) */
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+.font-body {
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark body,
+body.dark {
+  background-color: #0a0f1a;
+}
+
+/* Leaflet map z-index fix — modal ustidan chiqmasligi uchun */
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom,
+.leaflet-control {
+  z-index: 1 !important;
+}

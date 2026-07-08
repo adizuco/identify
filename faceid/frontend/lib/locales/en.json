@@ -1,0 +1,693 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "users": "Employees",
+    "admins": "Admins",
+    "attendance": "Attendance",
+    "companies": "Companies",
+    "offices": "Offices",
+    "branches": "Offices",
+    "departments": "Departments",
+    "positions": "Positions",
+    "schedules": "Schedules",
+    "fines": "Fines",
+    "payments": "Salary Payments",
+    "activity": "Activity",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "faceid_admin": "HRD",
+    "faceid": "HRD",
+    "reports": "Reports",
+    "holidays": "Holidays",
+    "group_hr": "HR",
+    "group_payroll": "Payroll",
+    "group_operations": "Operations",
+    "my_salary": "My Salary",
+    "my_fines": "My Fines",
+    "my_requests": "My Requests",
+    "check_in": "Check In",
+    "live_map": "Live Map",
+    "support": "Support",
+    "management_system": "Management System",
+    "diagnostics": "Diagnostics"
+  },
+  "stats": {
+    "total_users": "Total Employees",
+    "total_companies": "Total Companies",
+    "today_entries": "Today's Entries",
+    "weekly_attendance": "Weekly Attendance Stats",
+    "late_percentage": "Late Percentage",
+    "on_time": "On Time",
+    "late": "Late",
+    "daily_in_out": "Daily In/Out",
+    "in_count": "In",
+    "out_count": "Out"
+  },
+  "users": {
+    "title_employees": "Employees List",
+    "title_admins": "Admins List",
+    "add_employee": "Add Employee",
+    "add_admin": "Add Admin",
+    "import_csv": "CSV Import",
+    "table": {
+      "id": "ID",
+      "photo": "Photo",
+      "name": "Full Name",
+      "phone": "Phone",
+      "role": "Role",
+      "actions": "Actions"
+    },
+    "roles": {
+      "super_admin": "Super Admin",
+      "company_admin": "Admin",
+      "worker": "Employee"
+    },
+    "modal": {
+      "add_title": "Add New Employee",
+      "edit_title": "Edit Employee",
+      "name": "Full Name",
+      "phone": "Phone",
+      "company": "Company",
+      "photo": "Photo",
+      "password": "Password",
+      "role": "Role",
+      "new_photo": "New Photo (optional)",
+      "cancel": "Cancel",
+      "add": "Add",
+      "save": "Save"
+    },
+    "active": "Active",
+    "all_employees": "All Employees",
+    "hire_new": "Hire New Employee",
+    "offline": "Offline"
+  },
+  "companies": {
+    "title": "Companies",
+    "no_admin": "No admin assigned",
+    "add_button": "Add Company",
+    "table": {
+      "id": "ID",
+      "name": "Name",
+      "admin": "Admin",
+      "location": "Location",
+      "actions": "Actions"
+    },
+    "map": {
+      "total_objects": "Total Objects"
+    },
+    "modal": {
+      "add_title": "New Company",
+      "edit_title": "Edit Company",
+      "name": "Name",
+      "location": "Location (Lat, Lon)",
+      "admin_section": "Admin Details",
+      "admin_name": "Name",
+      "admin_phone": "Phone",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update"
+    }
+  },
+  "offices": {
+    "title": "Offices",
+    "add_button": "Add Office",
+    "table": {
+      "id": "ID",
+      "name": "Name",
+      "location": "Location",
+      "actions": "Actions",
+      "empty": "No offices available"
+    },
+    "modal": {
+      "add_title": "New Office",
+      "edit_title": "Edit Office",
+      "name": "Name",
+      "location": "Location",
+      "cancel": "Cancel",
+      "save": "Save",
+      "update": "Update",
+      "location_required": "Please select the office location on the map"
+    }
+  },
+  "schedule": {
+    "title": "Work Schedule",
+    "add_button": "Add Schedule",
+    "not_set": "Not set",
+    "no_workers": "No employees available",
+    "error": "Error",
+    "time_error": "End time must be after start time!",
+    "table": {
+      "id": "ID",
+      "employee": "Employee",
+      "phone": "Phone",
+      "start": "Start",
+      "end": "End",
+      "actions": "Actions"
+    },
+    "modal": {
+      "add_title": "Set Work Hours",
+      "edit_title": "Edit Work Hours",
+      "employee": "Employee",
+      "select": "Select...",
+      "start": "Start time",
+      "end": "End time",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "attendance": {
+    "title": "Attendance History",
+    "export_csv": "Download CSV",
+    "late": "Late",
+    "on_time": "On time",
+    "table": {
+      "time": "Time",
+      "employee": "Employee",
+      "status": "Status",
+      "in": "In",
+      "out": "Out"
+    }
+  },
+  "settings": {
+    "title": "Company Settings",
+    "name": "Company Name",
+    "location": "Main Location (Lat, Lon)",
+    "location_hint": "* Main point for distance calculation in bot.",
+    "save": "Save Changes",
+    "password_section": "Change Password",
+    "current_password": "Current Password",
+    "new_password": "New Password",
+    "confirm_password": "Confirm Password",
+    "change_password": "Change",
+    "radius": "Geofencing Radius (meters)",
+    "radius_hint": "* Employees can check in within this radius",
+    "account_settings": "Account Settings",
+    "department": "Department",
+    "download_certificate": "Download Certificate",
+    "enroll_new": "Enroll New Employee",
+    "face_admin": "Face ID Administration",
+    "locations": "Locations",
+    "manage_role": "Manage Role",
+    "org_details": "Organization Details",
+    "revoke_access": "Revoke Access",
+    "role_short": "Role",
+    "save_changes": "Save Changes"
+  },
+  "profile": {
+    "title": "My Profile",
+    "info": "Personal Information",
+    "name": "Full Name",
+    "phone": "Phone",
+    "role": "Position",
+    "company": "Company",
+    "schedule": "Work Schedule",
+    "start_time": "Start",
+    "end_time": "End",
+    "no_schedule": "Schedule not set",
+    "my_attendance": "My Attendance"
+  },
+  "common": {
+    "error": "Error",
+    "unknown": "Unknown",
+    "search": "Search...",
+    "select": "Select...",
+    "clear": "Clear",
+    "no_data": "No data found",
+    "showing": "Showing",
+    "confirm_delete": "Confirm deletion",
+    "delete": "Delete",
+    "search_address": "Enter address...",
+    "optional": "optional",
+    "export": "Export PDF",
+    "filters": "Filters",
+    "search_branches": "Search offices...",
+    "search_employees": "Search by name, role or department...",
+    "view_all": "View All Logs",
+    "view_all_terminals": "View All Terminals",
+    "loading": "Loading...",
+    "map_loading": "Loading map...",
+    "edit": "Edit",
+    "email": "Email",
+    "showing_results": "Showing {{shown}} of {{total}} results"
+  },
+  "messages": {
+    "company_and_admin_created": "Company and admin created successfully!",
+    "company_created": "Company added!",
+    "company_created_admin_error": "Company created, but error creating admin",
+    "company_updated": "Company details updated!",
+    "user_created": "Employee added!",
+    "user_created_photo_error": "Employee added, but error uploading photo",
+    "user_deleted": "Employee deleted!",
+    "delete_user_confirm": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+    "office_created": "New office added!",
+    "office_updated": "Office details updated!",
+    "office_deleted": "Office deleted!",
+    "delete_office_confirm": "Are you sure you want to delete office {{name}}?",
+    "updated": "Data updated!",
+    "updated_photo_error": "Data updated, but error uploading photo",
+    "select_company": "Please select a company!",
+    "password_changed": "Password changed successfully!",
+    "password_mismatch": "New passwords do not match!",
+    "wrong_password": "Current password is incorrect!",
+    "holiday_created": "Holiday added!",
+    "holiday_deleted": "Holiday deleted!",
+    "delete_holiday_confirm": "Delete {{name}}?",
+    "import_success": "{{count}} employees imported successfully!",
+    "import_error": "Import error",
+    "delete_generic": "Delete {{name}}?"
+  },
+  "login": {
+    "title": "Identify System",
+    "subtitle": "Enter your credentials to access the system",
+    "phone": "Phone Number",
+    "password": "Password",
+    "button": "Login",
+    "checking": "Checking...",
+    "error_creds": "Invalid phone number or password!",
+    "footer": "Identify System. All rights reserved."
+  },
+  "reports": {
+    "title": "Monthly Report",
+    "month": "Month",
+    "table": {
+      "name": "Employee",
+      "days_present": "Days Present",
+      "late_count": "Late Count",
+      "on_time_rate": "On Time %"
+    }
+  },
+  "holidays": {
+    "title": "Holidays",
+    "add_button": "Add Holiday",
+    "table": {
+      "date": "Date",
+      "name": "Name",
+      "actions": "Actions",
+      "empty": "No holidays"
+    },
+    "modal": {
+      "add_title": "Add Holiday",
+      "name": "Name",
+      "date": "Date",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "how_it_works": "How it works",
+      "stats": "Stats",
+      "login": "Login"
+    },
+    "hero": {
+      "badge": "Modern attendance system",
+      "title_highlight": "Face recognition",
+      "title_rest": "attendance system",
+      "description": "Automatically track employee attendance using face recognition technology. With geolocation, Telegram bot and real-time reports.",
+      "cta": "Get started",
+      "learn_more": "Learn more"
+    },
+    "features": {
+      "title": "All features in one place",
+      "subtitle": "Identify provides all the tools your company needs for attendance management",
+      "face_id": {
+        "title": "Face Recognition (FaceID)",
+        "description": "AI-powered face recognition automatically identifies employees and records attendance"
+      },
+      "geolocation": {
+        "title": "Geolocation verification",
+        "description": "Employees can only check in within designated areas. GPS-based distance monitoring"
+      },
+      "dashboard": {
+        "title": "Real-time dashboard",
+        "description": "Monitor all data live. Check-ins, late arrivals and statistics all in one place"
+      },
+      "telegram": {
+        "title": "Telegram bot",
+        "description": "Employees mark attendance via Telegram. Admins receive instant notifications"
+      },
+      "multi_tenant": {
+        "title": "Multi-company",
+        "description": "Manage multiple companies and offices in one system. Separate admin for each"
+      },
+      "reports": {
+        "title": "Reports & statistics",
+        "description": "Track monthly reports, late percentages, work days and other metrics"
+      }
+    },
+    "how_it_works": {
+      "title": "Start in 3 simple steps",
+      "subtitle": "Setting up the system is easy — ready in minutes",
+      "step1": {
+        "title": "Sign up",
+        "description": "Create a company and log in as an admin"
+      },
+      "step2": {
+        "title": "Add employees",
+        "description": "Upload employee names, phone numbers and photos"
+      },
+      "step3": {
+        "title": "Start tracking",
+        "description": "Employees scan their face via Telegram bot to mark attendance"
+      }
+    },
+    "stats": {
+      "title": "Reliable numbers",
+      "subtitle": "Our system works fast, accurately and non-stop",
+      "accuracy": "Face recognition accuracy",
+      "speed": "Recognition speed",
+      "uptime": "Continuous uptime"
+    },
+    "cta": {
+      "title": "Start today",
+      "description": "Monitor your company's attendance with modern technology. Try it for free!",
+      "button": "Start for free"
+    },
+    "footer": {
+      "rights": "All rights reserved."
+    }
+  },
+  "departments": {
+    "title": "Departments",
+    "add_button": "Add department",
+    "table": {
+      "id": "ID",
+      "name": "Name",
+      "employee_count": "Employees",
+      "actions": "Actions",
+      "empty": "No departments"
+    },
+    "modal": {
+      "add_title": "New department",
+      "edit_title": "Edit department",
+      "name": "Department name",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "positions": {
+    "title": "Positions",
+    "add_button": "Add position",
+    "table": {
+      "id": "ID",
+      "name": "Name",
+      "employee_count": "Employees",
+      "actions": "Actions",
+      "empty": "No positions"
+    },
+    "modal": {
+      "add_title": "New position",
+      "edit_title": "Edit position",
+      "name": "Position name",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "fines": {
+    "title": "Fines",
+    "add_button": "Create fine",
+    "assign_button": "Assign fine to employee",
+    "assigned_button": "Assigned fines",
+    "status": {
+      "active": "Enabled",
+      "inactive": "Disabled"
+    },
+    "types": {
+      "late_arrival": "Late arrival",
+      "no_show": "No show",
+      "missing_day": "Missing day",
+      "early_leave": "Early leave"
+    },
+    "table": {
+      "name": "Fine name",
+      "status": "Status",
+      "company": "Company",
+      "types": "Fine types",
+      "updated": "Updated",
+      "actions": "Actions",
+      "empty": "No fines"
+    },
+    "modal": {
+      "add_title": "New fine",
+      "edit_title": "Edit fine",
+      "name": "Fine name",
+      "amount": "Amount",
+      "active_types": "Active types",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "payments": {
+    "title": "Salary Payments",
+    "history_title": "Salary History",
+    "add_button": "Add payment",
+    "view_history": "Payments list",
+    "calculate": "Set salary",
+    "add_bonus": "Add bonus",
+    "calculated_title": "Calculated salary",
+    "base_salary": "Base salary",
+    "bonuses": "Bonuses",
+    "fines_total": "Fines",
+    "paid": "Paid",
+    "remaining": "Remaining",
+    "total": "Total",
+    "salary_type": "Salary type",
+    "amount": "Amount",
+    "start_date": "Start date",
+    "monthly": "Monthly",
+    "table": {
+      "employee": "Employee",
+      "amount": "Amount",
+      "month": "Month",
+      "year": "Year",
+      "actions": "Actions",
+      "empty": "No payments"
+    },
+    "modal": {
+      "add_title": "New payment",
+      "edit_title": "Edit payment",
+      "employee": "Employee",
+      "amount": "Amount",
+      "month": "Month",
+      "year": "Year",
+      "note": "Note",
+      "cancel": "Cancel",
+      "save": "Save",
+      "month_placeholder": "September"
+    }
+  },
+  "activity": {
+    "title": "Employee monitoring",
+    "table": {
+      "time": "Time",
+      "employee": "Employee",
+      "action": "Action",
+      "details": "Details",
+      "empty": "No activity"
+    },
+    "view_calendar": "Calendar",
+    "view_list": "List",
+    "present": "Present",
+    "late_today": "Late today",
+    "all_offices": "All Offices",
+    "all_status": "All Status",
+    "on_time": "On Time",
+    "late": "Late",
+    "unverified": "Unverified",
+    "manual_entry": "Manual Entry",
+    "col_employee": "Employee",
+    "col_office": "Office",
+    "col_time_in": "Time In",
+    "col_method": "Method",
+    "col_status": "Status",
+    "col_action": "Action",
+    "insight_title": "Weekly Trend Insight",
+    "insight_body": "Attendance is up by 12% compared to last Tuesday. Most employees are utilizing Face ID for check-ins, reducing the average queue time at the front desk by 4 minutes.",
+    "view_usage": "View Face ID Usage",
+    "reg_checkin": "Reg. Check-in Time",
+    "pending_verifications": "Pending Verifications",
+    "manual_overrides": "Manual overrides",
+    "identity_mismatches": "Identity mismatches",
+    "review_flags": "Review Flags"
+  },
+  "requests": {
+    "title": "Extra work requests",
+    "table": {
+      "employee": "Employee",
+      "date": "Date",
+      "description": "Description",
+      "time": "Time",
+      "status": "Status"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    }
+  },
+  "branches": {
+    "title": "Offices",
+    "subtitle": "Offices list",
+    "add_button": "New office",
+    "table": {
+      "name": "Name",
+      "company": "Company",
+      "address": "Address",
+      "radius": "Radius (m)",
+      "actions": "Actions",
+      "empty": "No offices"
+    },
+    "modal": {
+      "add_title": "New office",
+      "edit_title": "Edit office",
+      "name": "Name",
+      "location": "Address",
+      "radius": "Radius (meters)",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "add_new": "Add New Office",
+    "regional_distribution": "Regional Distribution",
+    "downtown": "Downtown Area",
+    "industrial": "Industrial Areas",
+    "quick_checkin": "Quick Check-In",
+    "configure_hint": "Configure terminal for automated attendance tracking.",
+    "configure_terminal": "Configure Terminal",
+    "team_size": "Team Size",
+    "status_active": "Active",
+    "status_maintenance": "Maintenance"
+  },
+  "dashboard_view": {
+    "title": "Employee management",
+    "create_request": "Create manual attendance",
+    "stats": {
+      "all": "All",
+      "working": "Working",
+      "late": "Late",
+      "absent": "Absent"
+    },
+    "requests_title": "Extra work requests",
+    "table": {
+      "employee": "Employee",
+      "date": "Date",
+      "description": "Description",
+      "time": "Time",
+      "status": "Status"
+    },
+    "absences": "Absences",
+    "alert_dept": "Alert Department Heads",
+    "checkin_methods": "Check-in Methods",
+    "on_leave": "On Leave",
+    "peak_times": "Peak Check-In Times",
+    "pending": "Pending requests",
+    "quick_check_in": "Quick Check In",
+    "recent_activity": "Recent Activity",
+    "unexcused": "Unexcused",
+    "subtitle": "Real-time attendance metrics for today, {{date}}",
+    "last_12h": "Last 12 hours",
+    "system_performance": "System performance across devices",
+    "method_faceid": "Face ID Terminals",
+    "method_mobile": "Employee Mobile App",
+    "method_manual": "Manual Overrides"
+  },
+  "worker_requests": {
+    "create": "Submit request",
+    "desc_placeholder": "Extra shift on a holiday..."
+  },
+  "employee_modal": {
+    "first_name": "First name",
+    "last_name": "Last name",
+    "country_code": "Country code",
+    "phone": "Phone",
+    "position": "Position",
+    "department": "Department",
+    "branches": "Branches",
+    "schedule": "Schedule",
+    "schedule_search": "Search schedules",
+    "base_salary": "Base salary",
+    "photo": "Profile photo",
+    "photo_hint": "JPG / PNG. Used for the directory and Face ID."
+  },
+  "mini_app": {
+    "greeting": "Hello, {{name}}!",
+    "company": "{{company}}",
+    "btn_check_in": "Check In",
+    "btn_check_out": "Check Out",
+    "type_check_in": "Checking In",
+    "type_check_out": "Checking Out",
+    "camera_title": "Take a selfie",
+    "camera_hint": "Position your face in the circle",
+    "camera_hint_auto": "Position your face in the circle",
+    "face_detected": "Face detected, hold still...",
+    "auto_capture_hint": "Photo will be taken automatically when face is detected",
+    "model_loading": "Loading face detection...",
+    "camera_capture": "Capture",
+    "verifying": "Verifying...",
+    "getting_location": "Getting location...",
+    "submitting": "Submitting...",
+    "success_title": "Success!",
+    "success_time": "Time: {{time}}",
+    "success_location": "Location: {{location}}",
+    "success_distance": "Distance: {{distance}}m",
+    "error_face": "Face mismatch. Please try again.",
+    "error_location": "Too far from office! Distance: {{distance}}m",
+    "error_camera_denied": "Camera access denied. Please enable it in settings.",
+    "error_location_denied": "Location access denied. Please enable it in settings.",
+    "error_network": "Network error. Please try again.",
+    "error_not_registered": "You are not registered. Contact your admin.",
+    "error_not_worker": "This app is for workers only.",
+    "retry": "Try Again",
+    "close": "Close",
+    "loading": "Loading..."
+  },
+  "calendar": {
+    "absent": "Absent",
+    "high": "High",
+    "late": "Late",
+    "low": "Low",
+    "medium": "Medium",
+    "present": "Present",
+    "select_day": "Select a day",
+    "tap_hint": "Tap a day to see attendance details.",
+    "today": "Today"
+  },
+  "live_map": {
+    "active_workers": "Active employees",
+    "empty": "No one is at work right now"
+  },
+  "location_picker": {
+    "hint": "Tap the map or drag the pin to set the office location",
+    "use_my_location": "Use my location",
+    "not_set": "Location not selected yet",
+    "radius": "Check-in radius"
+  },
+  "diagnostics": {
+    "title": "Attendance Diagnostics",
+    "subtitle": "Why check-ins may not appear — readiness and raw data",
+    "refresh": "Refresh",
+    "blockers": "Likely blockers",
+    "blocker_no_office": "No office has a valid location — check-ins are not geofenced.",
+    "blocker_no_face": "No worker has a Face ID photo enrolled — face match will fail.",
+    "workers": "Workers",
+    "with_face": "With Face ID",
+    "with_office": "With office",
+    "with_schedule": "With schedule",
+    "today_entries": "Today's check-ins",
+    "offices": "Offices (geolocation)",
+    "readiness": "Worker readiness",
+    "recent_raw": "Recent check-ins (raw)",
+    "valid": "Valid",
+    "invalid": "No coordinates",
+    "no_offices": "No offices",
+    "no_entries": "No check-ins recorded yet",
+    "col_name": "Name",
+    "col_coords": "Coordinates",
+    "col_radius": "Radius",
+    "col_status": "Status",
+    "col_worker": "Worker",
+    "col_type": "Type",
+    "col_method": "Method"
+  }
+}

@@ -1,0 +1,21 @@
+name: Check Logs
+on: workflow_dispatch
+jobs:
+  logs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get logs
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          password: ${{ secrets.SERVER_PASSWORD }}
+          script: |
+            echo "=== API LOGS ==="
+            docker logs faceid-api --tail 50 2>&1
+            echo ""
+            echo "=== ENV CHECK ==="
+            docker exec faceid-api env | grep -E "TELEGRAM_BOT_TOKEN|FRONTEND_URL" | sed 's/\(.\{20\}\).*/\1.../'
+            echo ""
+            echo "=== FRONTEND LOGS ==="
+            docker logs faceid-frontend --tail 20 2>&1

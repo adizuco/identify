@@ -1,0 +1,43 @@
+services:
+  bot:
+    build:
+      context: ./faceid
+      dockerfile: backend/Dockerfile
+    container_name: faceid-bot
+    restart: always
+    env_file:
+      - ./faceid/backend/.env
+    environment:
+      - FACES_DIR=/app/faces
+    volumes:
+      - faces_data:/app/faces
+
+  api:
+    build:
+      context: ./faceid
+      dockerfile: backend/Dockerfile.api
+    container_name: faceid-api
+    restart: always
+    env_file:
+      - ./faceid/backend/.env
+    environment:
+      - FACES_DIR=/app/faces
+      - FRONTEND_URL=${FRONTEND_URL:-https://www.identify.uz}
+    volumes:
+      - faces_data:/app/faces
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./faceid/frontend
+      dockerfile: Dockerfile
+    container_name: faceid-frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./faceid/frontend/.env.local
+
+volumes:
+  faces_data:

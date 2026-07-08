@@ -1,0 +1,63 @@
+name: Deploy to Server
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Copy files to server
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          password: ${{ secrets.SERVER_PASSWORD }}
+          source: "faceid/,docker-compose.yml"
+          target: /root/identfy
+
+      - name: Deploy with Docker
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          password: ${{ secrets.SERVER_PASSWORD }}
+          script: |
+            cd /root/identfy
+
+            mkdir -p faceid/backend faceid/frontend
+
+            # .env fayllarni yaratish (GitHub Secrets dan)
+            cat > faceid/backend/.env <<ENVEOF
+            TELEGRAM_BOT_TOKEN=${{ secrets.TELEGRAM_BOT_TOKEN }}
+            OWNER_ID=${{ secrets.OWNER_ID }}
+            SUPABASE_URL=${{ secrets.SUPABASE_URL }}
+            SUPABASE_KEY=${{ secrets.SUPABASE_KEY }}
+            MINI_APP_URL=https://www.identify.uz/mini-app
+            FRONTEND_URL=https://www.identify.uz
+            ENVEOF
+
+            cat > faceid/frontend/.env.local <<ENVEOF
+            NEXT_PUBLIC_SUPABASE_URL=${{ secrets.SUPABASE_URL }}
+            NEXT_PUBLIC_SUPABASE_ANON_KEY=${{ secrets.SUPABASE_ANON_KEY }}
+            NEXT_PUBLIC_GOOGLE_MAPS_KEY=${{ secrets.GOOGLE_MAPS_KEY }}
+            NEXT_PUBLIC_API_URL=
+            ENVEOF
+
+            # Docker build va restart (down qilmasdan, downtime kamaytirish)
+            docker compose up -d --build --remove-orphans
+
+            # Containerlar holatini tekshirish
+            sleep 10
+            docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+            echo "--- API logs ---"
+            docker logs faceid-api --tail 30 2>&1 || echo "faceid-api container not found"
+            echo "--- Bot logs ---"
+            docker logs faceid-bot --tail 10 2>&1 || echo "faceid-bot container not found"
+
+            # Tozalash (eski imagelar)
+            docker image prune -f
